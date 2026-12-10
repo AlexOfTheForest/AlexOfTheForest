@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" width="960" height="402" role="img" aria-label="FXServer-style console introducing AlexOfTheForest, a FiveM server developer from Slovakia">
+<rect width="960" height="402" rx="8" fill="#16181d"/>
+<rect width="960" height="34" rx="8" fill="#22252c"/>
+<rect y="26" width="960" height="8" fill="#22252c"/>
+<text x="16" y="22" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', 'Courier New', monospace" font-size="13" fill="#8f99ab">FXServer — OfTheForest</text>
+<g stroke="#8f99ab" stroke-width="1.2" fill="none">
+  <line x1="840" y1="17" x2="852" y2="17"/>
+  <rect x="884" y="11" width="11" height="11"/>
+  <line x1="926" y1="11" x2="937" y2="22"/><line x1="937" y1="11" x2="926" y2="22"/>
+</g>
+<g font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', 'Courier New', monospace" font-size="14.5">
+<text x="22" y="58" xml:space="preserve" opacity="0"><tspan fill="#6fb3d2">[ citizen-server-impl] </tspan><tspan fill="#d8dee9">Server owner: AlexOfTheForest  (Slovakia)</tspan><set attributeName="opacity" to="1" begin="0.35s" fill="freeze"/></text>
+<text x="22" y="81" xml:space="preserve" opacity="0"><tspan fill="#6fb3d2">[ citizen-server-impl] </tspan><tspan fill="#d8dee9">Role: FiveM server developer / scripter</tspan><set attributeName="opacity" to="1" begin="0.57s" fill="freeze"/></text>
+<text x="22" y="104" xml:space="preserve" opacity="0"><tspan fill="#a3be8c">[           resources] </tspan><tspan fill="#d8dee9">Scanning resources.</tspan><set attributeName="opacity" to="1" begin="0.79s" fill="freeze"/></text>
+<text x="22" y="127" xml:space="preserve" opacity="0"><tspan fill="#a3be8c">[           resources] </tspan><tspan fill="#d8dee9">Found 4 resources.</tspan><set attributeName="opacity" to="1" begin="1.01s" fill="freeze"/></text>
+<text x="22" y="150" xml:space="preserve" opacity="0"><tspan fill="#6fb3d2">[    c-scripting-core] </tspan><tspan fill="#d8dee9">Creating script environments for oftheforest_discord</tspan><set attributeName="opacity" to="1" begin="1.23s" fill="freeze"/></text>
+<text x="22" y="173" xml:space="preserve" opacity="0"><tspan fill="#a3be8c">[           resources] </tspan><tspan fill="#d8dee9">Started resource oftheforest_discord</tspan><tspan fill="#616e88">     -- Discord Rich Presence for FiveM</tspan><set attributeName="opacity" to="1" begin="1.45s" fill="freeze"/></text>
+<text x="22" y="196" xml:space="preserve" opacity="0"><tspan fill="#6fb3d2">[    c-scripting-core] </tspan><tspan fill="#d8dee9">Creating script environments for oftheforest_antibunny</tspan><set attributeName="opacity" to="1" begin="1.67s" fill="freeze"/></text>
+<text x="22" y="219" xml:space="preserve" opacity="0"><tspan fill="#a3be8c">[           resources] </tspan><tspan fill="#d8dee9">Started resource oftheforest_antibunny</tspan><tspan fill="#616e88">   -- ragdolls players who bunny-hop</tspan><set attributeName="opacity" to="1" begin="1.89s" fill="freeze"/></text>
+<text x="22" y="242" xml:space="preserve" opacity="0"><tspan fill="#a3be8c">[           resources] </tspan><tspan fill="#d8dee9">Started resource Schoolbbs</tspan><tspan fill="#616e88">               -- React + Node classroom manager</tspan><set attributeName="opacity" to="1" begin="2.11s" fill="freeze"/></text>
+<text x="22" y="265" xml:space="preserve" opacity="0"><tspan fill="#a3be8c">[           resources] </tspan><tspan fill="#d8dee9">Started resource RitterTurnier</tspan><tspan fill="#616e88">           -- C# console program</tspan><set attributeName="opacity" to="1" begin="2.33s" fill="freeze"/></text>
+<text x="22" y="288" xml:space="preserve" opacity="0"><tspan fill="#ebcb8b">[         script:alex] </tspan><tspan fill="#d8dee9">lua  c#  typescript  javascript  html/css  php  mysql</tspan><set attributeName="opacity" to="1" begin="2.55s" fill="freeze"/></text>
+<text x="22" y="311" xml:space="preserve" opacity="0"><tspan fill="#ebcb8b">[         script:alex] </tspan><tspan fill="#d8dee9">open for commissions and freelance FiveM work</tspan><set attributeName="opacity" to="1" begin="2.77s" fill="freeze"/></text>
+<text x="22" y="334" xml:space="preserve" opacity="0"><tspan fill="#b48ead">[          svadhesive] </tspan><tspan fill="#d8dee9">Server started. Thanks for connecting.</tspan><set attributeName="opacity" to="1" begin="2.99s" fill="freeze"/></text>
+<text x="22" y="357" fill="#d8dee9" opacity="0">&gt;<set attributeName="opacity" to="1" begin="3.21s" fill="freeze"/></text>
+<rect x="38.0" y="344" width="8" height="16" fill="#d8dee9" opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="3.21s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
